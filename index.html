@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO & Metadata -->
+    <title>Artists and Athletes for Change | Family Storybook & Legacy Keepsake Service</title>
+    <meta name="description" content="Turn your family stories into a professional legacy book. Guided interviews, archival-quality printing, and expert narrative construction by 6x published author Kiminou Knox.">
+    <meta name="keywords" content="Family History Book, Personal Historian, Memoir Service, Legacy Gift, Oral History, Custom Book Binding, Storyworth Alternative, Artists and Athletes for Change">
+    <meta name="author" content="Kiminou Knox">
+    
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:title" content="Give the Gift of Legacy | Artists and Athletes for Change">
+    <meta property="og:description" content="Turn family memories into a beautiful, library-quality printed book. Limited New Year Edition available now.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=1974&auto=format&fit=crop">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#1c1917',   /* stone-900 */
+                            primary: '#44403c', /* stone-700 */
+                            cream: '#f5f5f4',   /* stone-100 */
+                            gold: '#b45309',    /* amber-700 */
+                            goldLight: '#d97706',
+                            paper: '#fafaf9',
+                            alert: '#991b1b',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(30px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #fafaf9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #d6d3d1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #a8a29e;
+        }
+
+        /* Hero Background */
+        .hero-bg {
+            background-image: linear-gradient(to bottom, rgba(28, 25, 23, 0.6), rgba(28, 25, 23, 0.85)), url('https://images.unsplash.com/photo-1455390582262-044cdead277a?q=80&w=2073&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        /* Book Mockup 3D Effect */
+        .book-shadow {
+            box-shadow: 
+                0 20px 25px -5px rgba(0, 0, 0, 0.15), 
+                0 10px 10px -5px rgba(0, 0, 0, 0.1),
+                -5px 0 15px rgba(0,0,0,0.2) inset;
+        }
+        
+        /* Animation Classes */
+        .fade-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .fade-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Radio Card Styling */
+        .radio-card:checked + div {
+            border-color: #b45309;
+            background-color: #fffbeb;
+            color: #b45309;
+            box-shadow: 0 4px 6px -1px rgba(180, 83, 9, 0.15);
+        }
+        .radio-card:checked + div .check-icon {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-brand-paper text-brand-primary font-sans antialiased selection:bg-brand-gold selection:text-white pt-10">
+
+    <!-- Flash Sale Banner -->
+    <div class="bg-brand-alert text-white text-center py-2.5 text-xs md:text-sm font-bold uppercase tracking-widest fixed w-full z-[70] top-0 shadow-md flex justify-center items-center gap-2">
+        <span class="w-2 h-2 bg-white rounded-full animate-pulse"></span>
+        Holiday Flash Sale: Offers Expire Tuesday
+        <span class="w-2 h-2 bg-white rounded-full animate-pulse"></span>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-300 bg-white/95 backdrop-blur-md border-b border-stone-200 top-[38px]" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer group" onclick="window.scrollTo(0,0)">
+                    <span class="font-serif text-2xl font-bold text-brand-dark tracking-tight group-hover:text-brand-gold transition-colors">AAFC<span class="text-brand-gold">.</span></span>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#process" class="text-sm font-medium text-brand-primary hover:text-brand-gold transition-colors">How It Works</a>
+                    <a href="#packages" class="text-sm font-medium text-brand-primary hover:text-brand-gold transition-colors">Packages</a>
+                    <a href="#faq" class="text-sm font-medium text-brand-primary hover:text-brand-gold transition-colors">FAQ</a>
+                    <button onclick="openModal('General')" class="bg-brand-dark text-white px-6 py-2.5 rounded-full text-sm font-medium hover:bg-brand-gold transition-all duration-300 shadow-lg hover:shadow-brand-gold/20 transform hover:-translate-y-0.5">
+                        Book Your Session
+                    </button>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button onclick="toggleMobileMenu()" class="text-brand-dark hover:text-brand-gold focus:outline-none p-2 rounded-md active:bg-stone-100">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-stone-200 absolute w-full z-[40] shadow-xl transition-all duration-300 ease-in-out origin-top top-20">
+            <div class="px-4 pt-4 pb-6 space-y-2">
+                <a href="#process" onclick="toggleMobileMenu()" class="block px-4 py-3 text-base font-medium text-stone-600 hover:text-brand-gold hover:bg-stone-50 rounded-md">How It Works</a>
+                <a href="#packages" onclick="toggleMobileMenu()" class="block px-4 py-3 text-base font-medium text-stone-600 hover:text-brand-gold hover:bg-stone-50 rounded-md">Packages</a>
+                <a href="#faq" onclick="toggleMobileMenu()" class="block px-4 py-3 text-base font-medium text-stone-600 hover:text-brand-gold hover:bg-stone-50 rounded-md">FAQ</a>
+                <button onclick="openModal('General'); toggleMobileMenu()" class="w-full text-left px-4 py-3 text-base font-medium text-brand-gold font-bold bg-brand-paper mt-2 rounded-md border border-brand-gold/20">
+                    Book Session
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative hero-bg h-screen min-h-[700px] flex items-center justify-center text-center px-4 pt-10">
+        <div class="relative z-10 max-w-4xl mx-auto space-y-8 fade-enter visible">
+            
+            <!-- Badge -->
+            <div class="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white/95 text-sm font-medium tracking-wide shadow-lg animate-float">
+                <i data-lucide="sparkles" class="w-4 h-4 text-brand-goldLight"></i>
+                <span>Limited New Year Edition 2026</span>
+            </div>
+            
+            <!-- Headline -->
+            <h1 class="font-serif text-5xl md:text-7xl font-bold text-white leading-tight tracking-tight drop-shadow-xl">
+                Your family's story.<br />
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-100 to-amber-400 italic pr-2">Voiced, Captured, & Published.</span>
+            </h1>
+            
+            <!-- Subhead -->
+            <p class="text-lg md:text-xl text-stone-200 max-w-2xl mx-auto leading-relaxed font-light drop-shadow-md">
+                The Artists and Athletes for Change team guides your family through the storytelling process and turns your memories into a finished publication delivered in the New Year.
+            </p>
+            
+            <!-- CTAs -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center pt-6">
+                <button onclick="openModal('Hero')" class="w-full sm:w-auto px-8 py-4 bg-white text-brand-dark rounded-full font-bold text-lg hover:bg-brand-gold hover:text-white transition-all duration-300 shadow-2xl transform hover:-translate-y-1 hover:shadow-brand-gold/50">
+                    Reserve Story Session
+                </button>
+                <a href="#sample-pages" class="w-full sm:w-auto px-8 py-4 bg-white/10 border border-white/30 text-white rounded-full font-medium hover:bg-white/20 transition-all duration-300 backdrop-blur-sm flex items-center justify-center gap-2">
+                    <i data-lucide="book-open" class="w-5 h-5"></i>
+                    See Sample Pages
+                </a>
+            </div>
+
+            <!-- Author Trust -->
+            <div class="pt-8 opacity-90">
+                <p class="text-stone-300 text-xs font-bold uppercase tracking-[0.2em] mb-3">Guided by 6x Published Author</p>
+                <div class="flex items-center justify-center gap-3">
+                    <span class="h-px w-12 bg-gradient-to-r from-transparent to-brand-goldLight"></span>
+                    <span class="font-serif text-xl text-white tracking-wide">Kiminou Knox & The AAFC Team</span>
+                    <span class="h-px w-12 bg-gradient-to-l from-transparent to-brand-goldLight"></span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Down Indicator -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce cursor-pointer" onclick="document.getElementById('process').scrollIntoView({behavior: 'smooth'})">
+            <i data-lucide="chevron-down" class="w-8 h-8 text-white/50 hover:text-white transition-colors"></i>
+        </div>
+    </header>
+
+    <!-- Authority/Trust Strip -->
+    <section class="bg-brand-dark text-white py-14 border-b border-stone-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 text-center divide-y md:divide-y-0 md:divide-x divide-stone-800">
+                <div class="p-4 fade-on-scroll">
+                    <div class="text-brand-gold mb-4 flex justify-center"><i data-lucide="mic" class="w-10 h-10"></i></div>
+                    <h3 class="font-serif text-2xl mb-2">Authentic Voice</h3>
+                    <p class="text-stone-400 text-sm leading-relaxed max-w-xs mx-auto">We capture the real, unscripted voice of your family and package it for the world.</p>
+                </div>
+                <div class="p-4 fade-on-scroll" style="transition-delay: 100ms;">
+                    <div class="text-brand-gold mb-4 flex justify-center"><i data-lucide="pen-tool" class="w-10 h-10"></i></div>
+                    <h3 class="font-serif text-2xl mb-2">Professional Craft</h3>
+                    <p class="text-stone-400 text-sm leading-relaxed max-w-xs mx-auto">Transformed by professional editors into a coherent, flowing narrative structure.</p>
+                </div>
+                <div class="p-4 fade-on-scroll" style="transition-delay: 200ms;">
+                    <div class="text-brand-gold mb-4 flex justify-center"><i data-lucide="library" class="w-10 h-10"></i></div>
+                    <h3 class="font-serif text-2xl mb-2">Family Publication</h3>
+                    <p class="text-stone-400 text-sm leading-relaxed max-w-xs mx-auto">A beautiful, archival-quality book that sits on your shelf for generations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- "How It Works" Section -->
+    <section class="py-24 bg-brand-paper relative overflow-hidden" id="process">
+        <!-- Decor -->
+        <div class="absolute top-0 right-0 w-64 h-64 bg-stone-200/20 rounded-full blur-3xl -mr-32 -mt-32"></div>
+        <div class="absolute bottom-0 left-0 w-64 h-64 bg-brand-gold/5 rounded-full blur-3xl -ml-32 -mb-32"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16 fade-on-scroll">
+                <h2 class="font-serif text-4xl md:text-5xl text-brand-dark mb-4">How It Works</h2>
+                <div class="h-1 w-24 bg-brand-gold mx-auto rounded-full"></div>
+            </div>
+
+            <div class="relative">
+                <!-- Connecting Line (Desktop) -->
+                <div class="hidden md:block absolute top-[60px] left-0 w-full h-0.5 bg-gradient-to-r from-transparent via-stone-300 to-transparent -z-10"></div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                    <!-- Step 1 -->
+                    <div class="group bg-white p-8 rounded-2xl shadow-sm border border-stone-100 relative fade-on-scroll hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+                        <div class="w-16 h-16 bg-brand-dark text-white rounded-full flex items-center justify-center text-2xl font-serif font-bold mb-6 mx-auto md:mx-0 ring-8 ring-brand-paper group-hover:bg-brand-gold transition-colors">1</div>
+                        <h3 class="text-2xl font-serif text-brand-dark mb-3">Choose Your Path</h3>
+                        <p class="text-stone-600 leading-relaxed">
+                            Select <strong>Digital</strong> to handle your own publishing, or <strong>Legacy/Custom</strong> for the full family meeting experience and a finished book.
+                        </p>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="group bg-white p-8 rounded-2xl shadow-sm border border-stone-100 relative fade-on-scroll hover:shadow-xl hover:-translate-y-2 transition-all duration-300" style="transition-delay: 100ms;">
+                        <div class="w-16 h-16 bg-brand-gold text-white rounded-full flex items-center justify-center text-2xl font-serif font-bold mb-6 mx-auto md:mx-0 ring-8 ring-brand-paper">2</div>
+                        <h3 class="text-2xl font-serif text-brand-dark mb-3">Story Construction</h3>
+                        <p class="text-stone-600 leading-relaxed">
+                            <strong>Digital:</strong> You upload content.<br>
+                            <strong>Legacy:</strong> We gather the family on Zoom, interview you, and construct the narrative for you.
+                        </p>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="group bg-white p-8 rounded-2xl shadow-sm border border-stone-100 relative fade-on-scroll hover:shadow-xl hover:-translate-y-2 transition-all duration-300" style="transition-delay: 200ms;">
+                        <div class="w-16 h-16 bg-brand-dark text-white rounded-full flex items-center justify-center text-2xl font-serif font-bold mb-6 mx-auto md:mx-0 ring-8 ring-brand-paper group-hover:bg-brand-gold transition-colors">3</div>
+                        <h3 class="text-2xl font-serif text-brand-dark mb-3">Receive Publication</h3>
+                        <p class="text-stone-600 leading-relaxed">
+                            You receive a finished product. Either a digital file ready for platforms, or a beautiful book shipped to your door.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Product Visual Section -->
+    <section class="py-24 bg-stone-100 overflow-hidden" id="sample-pages">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="lg:w-1/2 space-y-8 fade-on-scroll">
+                    <span class="text-brand-gold font-bold tracking-widest text-sm uppercase flex items-center gap-2">
+                        <span class="w-8 h-px bg-brand-gold"></span> The Artifact
+                    </span>
+                    <h2 class="font-serif text-4xl md:text-6xl text-brand-dark leading-tight">
+                        Not just a file.<br>
+                        <span class="italic text-stone-500 font-normal">A piece of history.</span>
+                    </h2>
+                    <p class="text-lg text-stone-600 leading-relaxed">
+                        We create with you in the session. We create <em>for</em> you in the book. Every page is thoughtfully designed to honor the story it holds.
+                    </p>
+                    <ul class="space-y-5">
+                        <li class="flex items-start gap-4 group">
+                            <div class="p-2 bg-white rounded-full shadow-sm group-hover:bg-brand-gold group-hover:text-white transition-colors">
+                                <i data-lucide="layout" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <strong class="text-brand-dark block text-lg">Clean Narrative Layout</strong>
+                                <span class="text-stone-600 text-sm">Professional typesetting with chapter breaks and pull quotes.</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4 group">
+                            <div class="p-2 bg-white rounded-full shadow-sm group-hover:bg-brand-gold group-hover:text-white transition-colors">
+                                <i data-lucide="pen-tool" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <strong class="text-brand-dark block text-lg">Illustration Accents</strong>
+                                <span class="text-stone-600 text-sm">Choose between classic photos or animated/cartoon style images.</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4 group">
+                            <div class="p-2 bg-white rounded-full shadow-sm group-hover:bg-brand-gold group-hover:text-white transition-colors">
+                                <i data-lucide="printer" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <strong class="text-brand-dark block text-lg">Publication Ready</strong>
+                                <span class="text-stone-600 text-sm">Whether digital or physical, your story is formatted for book printing.</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Visual Book Mockup (CSS only representation) -->
+                <div class="lg:w-1/2 relative fade-on-scroll [perspective:1500px]" style="transition-delay: 200ms;">
+                    <!-- Floating Animation Container -->
+                    <div class="animate-float">
+                        <div class="relative w-full max-w-md mx-auto aspect-[3/4] bg-stone-200 rounded-r-2xl rounded-l-md book-shadow transform rotate-y-6 rotate-3 hover:rotate-0 transition-transform duration-700 cursor-pointer">
+                            <div class="absolute inset-0 bg-brand-dark rounded-r-2xl rounded-l-sm overflow-hidden flex flex-col items-center justify-center text-center p-8 border-l-[12px] border-stone-800">
+                                <!-- Book Cover Design -->
+                                <div class="border border-brand-gold/40 p-8 h-full w-full flex flex-col justify-between items-center rounded-sm">
+                                    <div class="mt-12 space-y-4">
+                                        <span class="block text-brand-gold text-xs tracking-[0.4em] uppercase">The Family History of</span>
+                                        <span class="font-serif text-5xl text-white italic">The Millers</span>
+                                    </div>
+                                    <div class="w-32 h-32 border rounded-full flex items-center justify-center border-stone-700 text-stone-700">
+                                        <i data-lucide="users" class="w-12 h-12 opacity-30"></i>
+                                    </div>
+                                    <div class="mb-12 text-stone-500 text-xs tracking-[0.3em] uppercase">
+                                        Est. 1984
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Page Edge Effect -->
+                            <div class="absolute right-0 top-1 bottom-1 w-5 bg-gradient-to-l from-stone-300 via-white to-stone-200 rounded-r-sm shadow-inner"></div>
+                        </div>
+                        <!-- Reflection/Shadow -->
+                        <div class="w-2/3 h-4 mx-auto bg-black/20 blur-xl rounded-full mt-8"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages -->
+    <section class="py-24 bg-white" id="packages">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-on-scroll">
+                <span class="inline-block bg-brand-alert text-white px-4 py-1 rounded-full text-xs font-bold tracking-widest uppercase mb-4 animate-pulse">Expires December 21st, 2025</span>
+                <h2 class="font-serif text-4xl text-brand-dark mb-4">Choose Your Legacy Package</h2>
+                <p class="text-stone-500 max-w-2xl mx-auto">From digital-ready files to the full family experience. Prices reflect Holiday Special.</p>
+            </div>
+
+            <!-- 3 Columns Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+                
+                <!-- Digital Publication -->
+                <div class="bg-white border border-stone-200 rounded-2xl p-8 hover:shadow-xl hover:border-brand-gold/30 transition-all duration-300 fade-on-scroll h-full flex flex-col group">
+                    <h3 class="font-serif text-2xl text-brand-dark mb-2 group-hover:text-brand-gold transition-colors">Digital Publication</h3>
+                    <p class="text-xs text-stone-500 mb-4 h-8">You supply content, we package it.</p>
+                    <div class="mb-6 pt-4 border-t border-stone-100">
+                        <span class="text-stone-400 line-through text-sm block mb-1">$199.99</span>
+                        <span class="text-4xl font-serif text-brand-dark font-bold">$124.99</span>
+                    </div>
+                    <ul class="space-y-4 mb-8 text-sm text-stone-600 flex-grow">
+                        <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 text-stone-400 flex-shrink-0"></i> <span>You Upload Video/Audio/Text</span></li>
+                        <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 text-stone-400 flex-shrink-0"></i> <span>We Format & Package It</span></li>
+                        <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 text-brand-gold flex-shrink-0"></i> <strong>EPUB/PDF for Platforms</strong></li>
+                    </ul>
+                    <button onclick="openModal('Digital', 124.99)" class="w-full py-3 border border-brand-dark text-brand-dark rounded-full font-medium hover:bg-brand-dark hover:text-white transition-all duration-300">Select Digital</button>
+                </div>
+
+                <!-- Legacy Recorded Keepsake (Featured) -->
+                <div class="bg-brand-paper border-2 border-brand-gold rounded-2xl p-8 shadow-2xl relative transform lg:-translate-y-4 fade-on-scroll h-full flex flex-col z-10" style="transition-delay: 100ms;">
+                    <div class="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-brand-gold text-white px-4 py-1.5 rounded-full text-[10px] font-bold uppercase tracking-wider whitespace-nowrap shadow-lg">The Experience</div>
+                    <h3 class="font-serif text-3xl text-brand-dark mb-2">Legacy Recorded Keepsake</h3>
+                    <p class="text-xs text-stone-500 mb-4 h-8">We interview you. We write it. We print it.</p>
+                    <div class="mb-6 pt-4 border-t border-stone-200/50">
+                        <span class="text-stone-400 line-through text-sm block mb-1">$549.99</span>
+                        <span class="text-5xl font-serif text-brand-gold font-bold">$249.99</span>
+                    </div>
+                    <ul class="space-y-4 mb-8 text-sm text-stone-700 font-medium flex-grow">
+                        <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 text-brand-gold flex-shrink-0"></i> <strong>Family Zoom Interview</strong></li>
+                        <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 text-brand-gold flex-shrink-0"></i> <span>Story Construction by AAFC</span></li>
+                        <li class="flex gap-3 bg-brand-gold/10 p-2 rounded -mx-2"><i data-lucide="star" class="w-5 h-5 text-brand-gold flex-shrink-0"></i> <strong>1 Printed Book Shipped</strong></li>
+                        <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 text-brand-gold flex-shrink-0"></i> <span>10 Images (Regular or Animated)</span></li>
+                    </ul>
+                    <button onclick="openModal('LegacyRecorded', 249.99)" class="w-full py-4 bg-brand-gold text-white rounded-full font-bold hover:bg-brand-goldLight hover:scale-105 transition-all duration-300 shadow-lg">Select Legacy Keepsake</button>
+                </div>
+
+                <!-- Customized Legacy (Live) -->
+                <div class="bg-white border border-stone-200 rounded-2xl p-8 hover:shadow-xl hover:border-brand-gold transition-all duration-300 fade-on-scroll h-full flex flex-col group" style="transition-delay: 200ms;">
+                    <h3 class="font-serif text-2xl text-brand-dark mb-2 group-hover:text-brand-gold transition-colors">Customized Legacy</h3>
+                    <p class="text-xs text-stone-500 mb-4 h-8">Expanded story for a larger life.</p>
+                    <div class="mb-6 pt-4 border-t border-stone-100">
+                        <span class="text-stone-400 line-through text-sm block mb-1">$899.99</span>
+                        <span class="text-4xl font-serif text-brand-dark font-bold">$449.99</span>
+                    </div>
+                    <ul class="space-y-4 mb-8 text-sm text-stone-600 flex-grow">
+                        <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 text-stone-400 flex-shrink-0"></i> <strong>Family Zoom Interview</strong></li>
+                        <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 text-stone-400 flex-shrink-0"></i> <span>Professional Printed Book</span></li>
+                        <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 text-stone-400 flex-shrink-0"></i> <span>Text + Image Layouts</span></li>
+                        <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 text-stone-400 flex-shrink-0"></i> <strong>Unlimited Photo Flexibility</strong></li>
+                    </ul>
+                    <button onclick="openModal('CustomLegacy', 449.99)" class="w-full py-3 border border-brand-dark text-brand-dark rounded-full font-medium hover:bg-brand-dark hover:text-white transition-all duration-300">Select Customized</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section class="py-24 bg-brand-dark text-stone-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="font-serif text-3xl md:text-4xl text-white text-center mb-16">New Year Delivery Timeline</h2>
+            
+            <div class="relative">
+                <div class="absolute top-1/2 left-0 w-full h-px bg-stone-800 -z-10 hidden md:block"></div>
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-12 text-center">
+                    
+                    <div class="bg-brand-dark md:bg-transparent p-4 fade-on-scroll">
+                        <div class="w-4 h-4 bg-brand-gold rounded-full mx-auto mb-6 hidden md:block ring-4 ring-brand-dark"></div>
+                        <h4 class="text-white font-serif text-2xl mb-2">Today</h4>
+                        <p class="text-sm text-stone-400">Book your session</p>
+                    </div>
+
+                    <div class="bg-brand-dark md:bg-transparent p-4 fade-on-scroll" style="transition-delay: 100ms;">
+                        <div class="w-4 h-4 bg-brand-gold rounded-full mx-auto mb-6 hidden md:block ring-4 ring-brand-dark"></div>
+                        <h4 class="text-white font-serif text-2xl mb-2">Now to Dec 25</h4>
+                        <p class="text-sm text-stone-400">Sessions & Uploads</p>
+                    </div>
+
+                    <div class="bg-brand-dark md:bg-transparent p-4 fade-on-scroll" style="transition-delay: 200ms;">
+                        <div class="w-4 h-4 bg-brand-gold rounded-full mx-auto mb-6 hidden md:block ring-4 ring-brand-dark"></div>
+                        <h4 class="text-white font-serif text-2xl mb-2">+ 7 Days</h4>
+                        <p class="text-sm text-stone-400">Digital Book Delivered</p>
+                    </div>
+
+                    <div class="bg-brand-dark md:bg-transparent p-4 fade-on-scroll" style="transition-delay: 300ms;">
+                        <div class="w-4 h-4 bg-brand-gold rounded-full mx-auto mb-6 hidden md:block ring-4 ring-brand-dark"></div>
+                        <h4 class="text-white font-serif text-2xl mb-2">+ 14 Days</h4>
+                        <p class="text-sm text-stone-400">Printed Book Arrival*</p>
+                    </div>
+
+                </div>
+                <p class="text-center text-xs text-stone-600 mt-12 italic tracking-wide">*Timeline estimates for Legacy and Customized packages. Book early to guarantee delivery.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-24 bg-stone-50" id="faq">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="font-serif text-3xl text-brand-dark mb-12 text-center">Frequently Asked Questions</h2>
+            
+            <div class="space-y-4">
+                <!-- FAQ Item 1 -->
+                <div class="bg-white rounded-xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                    <button class="w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none" onclick="toggleFaq(this)">
+                        <span class="font-medium text-brand-dark text-lg">What happens in the Legacy Recorded Keepsake?</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 text-stone-400 transition-transform duration-300"></i>
+                    </button>
+                    <div class="hidden px-6 pb-6 text-stone-600 border-t border-stone-100 bg-stone-50/50 text-sm leading-relaxed pt-2">
+                        We schedule a Zoom call with your family. We interview you, ask the right questions, and then our team writes and constructs the story for you. You don't have to write a thing. You get a finished book shipped to you.
+                    </div>
+                </div>
+                <!-- FAQ Item 2 -->
+                <div class="bg-white rounded-xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                    <button class="w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none" onclick="toggleFaq(this)">
+                        <span class="font-medium text-brand-dark text-lg">Can I choose the style of images?</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 text-stone-400 transition-transform duration-300"></i>
+                    </button>
+                    <div class="hidden px-6 pb-6 text-stone-600 border-t border-stone-100 bg-stone-50/50 text-sm leading-relaxed pt-2">
+                        Yes! For the Legacy and Customized packages, you can choose between regular photo reproduction or our unique "Animated/Cartoon" style for a storybook feel. You select this preference at checkout.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="py-24 bg-brand-gold relative overflow-hidden">
+        <div class="absolute inset-0 bg-black/10"></div>
+        <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
+            <h2 class="font-serif text-4xl md:text-5xl text-white mb-6">Ready for your family story on the shelf?</h2>
+            <p class="text-white/90 text-lg mb-8 max-w-2xl mx-auto font-light">Bring your family together. Walk away with a recorded memory and a finished book that lives in your home.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button onclick="openModal('Bottom CTA')" class="px-10 py-4 bg-white text-brand-gold font-bold text-lg rounded-full shadow-2xl hover:bg-brand-paper hover:scale-105 transition-all duration-300">
+                    Book Your Story Session
+                </button>
+                <a href="mailto:aafcbbuilders@gmail.com?subject=Question about AAFC Storybook" class="px-10 py-4 bg-transparent border-2 border-white text-white font-bold text-lg rounded-full hover:bg-white/10 transition-all duration-300">
+                    Contact for Questions
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-dark text-stone-400 py-16 border-t border-stone-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-center md:text-left">
+                <span class="font-serif text-2xl font-bold text-white tracking-tight">AAFC<span class="text-brand-gold">.</span></span>
+                <p class="text-sm mt-3 text-stone-500">Building Legacy Through Story.</p>
+            </div>
+            <div class="text-sm text-stone-600">
+                &copy; 2025 Artists and Athletes for Change, a division of Marchitects. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal (Overhauled) -->
+    <div id="bookingModal" class="fixed inset-0 z-[100] hidden">
+        <!-- Backdrop -->
+        <div class="absolute inset-0 bg-brand-dark/90 backdrop-blur-sm transition-opacity" onclick="closeModal()"></div>
+        
+        <!-- Modal Content -->
+        <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full max-w-2xl bg-white rounded-2xl shadow-2xl overflow-hidden animate-fade-in-up max-h-[95vh] overflow-y-auto flex flex-col">
+            
+            <!-- Header -->
+            <div class="bg-brand-paper px-8 py-5 border-b border-stone-200 flex justify-between items-center sticky top-0 z-20">
+                <div>
+                    <h3 class="font-serif text-2xl text-brand-dark">Customize Your Legacy</h3>
+                    <p class="text-xs text-stone-500 uppercase tracking-wider">Step 1 of 2: Details</p>
+                </div>
+                <button onclick="closeModal()" class="text-stone-400 hover:text-brand-dark transition-colors p-2 hover:bg-stone-200 rounded-full"><i data-lucide="x" class="w-6 h-6"></i></button>
+            </div>
+            
+            <div class="p-8 space-y-8">
+                
+                <!-- Author's Promise Block -->
+                <div class="bg-stone-50 border border-stone-200 p-6 rounded-xl flex gap-5 items-start relative overflow-hidden shadow-sm">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-brand-gold/5 rounded-bl-full -mr-8 -mt-8"></div>
+                    <div class="flex-shrink-0">
+                        <div class="w-14 h-14 bg-brand-dark text-white rounded-full flex items-center justify-center font-serif font-bold text-2xl shadow-md border-2 border-brand-gold">K</div>
+                    </div>
+                    <div class="relative z-10">
+                        <h4 class="font-serif text-brand-dark font-bold text-lg mb-2">A Note from Kiminou Knox</h4>
+                        <p class="text-stone-600 text-sm italic leading-relaxed">
+                            "As a 6x published author, I know the difference between a transcript and a story. This isn't just data entry. We use narrative frameworks to ensure your family's voice is honored, polished, and preserved forever. That is my promise to you."
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Toggle: What's Inside -->
+                <div class="border border-stone-200 rounded-lg overflow-hidden">
+                    <button onclick="document.getElementById('book-specs').classList.toggle('hidden');" class="w-full flex justify-between items-center p-4 text-left hover:bg-stone-50 transition-colors">
+                        <span class="font-medium text-brand-dark flex items-center gap-2">
+                            <i data-lucide="book" class="w-4 h-4 text-brand-gold"></i>
+                            See What's Inside The Book
+                        </span>
+                        <i data-lucide="chevron-down" class="w-4 h-4 text-stone-400"></i>
+                    </button>
+                    <div id="book-specs" class="hidden px-4 pb-4 pt-0 text-sm text-stone-600 border-t border-stone-100 bg-stone-50/50">
+                        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-3 pl-2">
+                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-brand-gold rounded-full"></span>Archival-Grade Paper</li>
+                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-brand-gold rounded-full"></span>Professional Typesetting</li>
+                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-brand-gold rounded-full"></span>Custom Dedication Page</li>
+                            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-brand-gold rounded-full"></span>Image Restoration (Premium)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <form onsubmit="handleFormSubmit(event)" class="space-y-6">
+                    
+                    <!-- Package Select (Auto-filled) -->
+                    <div>
+                        <label class="block text-xs font-bold text-stone-500 uppercase tracking-wider mb-2">Selected Package</label>
+                        <select id="packageSelect" onchange="updateTotal()" class="w-full border-stone-300 rounded-lg focus:ring-brand-gold focus:border-brand-gold text-brand-dark font-serif text-lg p-3 bg-white shadow-sm cursor-pointer hover:border-brand-gold/50 transition-colors">
+                            <option value="124.99">Digital Publication ($124.99)</option>
+                            <option value="249.99">Legacy Recorded Keepsake ($249.99)</option>
+                            <option value="449.99">Customized Legacy Experience ($449.99)</option>
+                        </select>
+                    </div>
+
+                    <!-- Image Style Selector (Only for Legacy/Custom) -->
+                    <div id="imageStyleSection">
+                        <label class="block text-xs font-bold text-stone-500 uppercase tracking-wider mb-3">Image Style Preference</label>
+                        <div class="grid grid-cols-2 gap-3">
+                            <label class="cursor-pointer relative group">
+                                <input type="radio" name="imageStyle" class="peer sr-only radio-card" checked>
+                                <div class="border border-stone-200 rounded-xl p-4 hover:border-brand-gold/50 transition-all bg-white text-center group-hover:shadow-md">
+                                    <div class="w-full h-24 bg-stone-100 rounded-lg mb-2 flex items-center justify-center text-stone-400">
+                                        <i data-lucide="image" class="w-8 h-8"></i>
+                                    </div>
+                                    <span class="font-medium text-stone-700 text-sm">Regular Photos</span>
+                                </div>
+                            </label>
+                            <label class="cursor-pointer relative group">
+                                <input type="radio" name="imageStyle" class="peer sr-only radio-card">
+                                <div class="border border-stone-200 rounded-xl p-4 hover:border-brand-gold/50 transition-all bg-white text-center group-hover:shadow-md">
+                                    <div class="w-full h-24 bg-stone-100 rounded-lg mb-2 flex items-center justify-center text-stone-400">
+                                        <i data-lucide="smile" class="w-8 h-8"></i>
+                                    </div>
+                                    <span class="font-medium text-stone-700 text-sm">Animated/Cartoon</span>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Story Focus Cards -->
+                    <div>
+                        <label class="block text-xs font-bold text-stone-500 uppercase tracking-wider mb-3">Narrative Focus</label>
+                        <div class="grid grid-cols-2 gap-3">
+                            <!-- Card 1 -->
+                            <label class="cursor-pointer relative group">
+                                <input type="radio" name="focus" class="peer sr-only radio-card" checked>
+                                <div class="border border-stone-200 rounded-xl p-4 hover:border-brand-gold/50 transition-all bg-white h-full flex flex-col justify-between group-hover:shadow-md">
+                                    <div class="flex justify-between items-start mb-2">
+                                        <i data-lucide="baby" class="w-5 h-5 text-stone-400 group-hover:text-brand-gold"></i>
+                                        <div class="w-4 h-4 rounded-full border border-stone-300 flex items-center justify-center check-icon opacity-0 transition-opacity bg-brand-gold text-white"><i data-lucide="check" class="w-2 h-2"></i></div>
+                                    </div>
+                                    <span class="font-medium text-stone-700 text-sm">Childhood & Roots</span>
+                                </div>
+                            </label>
+                            
+                            <!-- Card 2 -->
+                            <label class="cursor-pointer relative group">
+                                <input type="radio" name="focus" class="peer sr-only radio-card">
+                                <div class="border border-stone-200 rounded-xl p-4 hover:border-brand-gold/50 transition-all bg-white h-full flex flex-col justify-between group-hover:shadow-md">
+                                    <div class="flex justify-between items-start mb-2">
+                                        <i data-lucide="briefcase" class="w-5 h-5 text-stone-400 group-hover:text-brand-gold"></i>
+                                        <div class="w-4 h-4 rounded-full border border-stone-300 flex items-center justify-center check-icon opacity-0 transition-opacity bg-brand-gold text-white"><i data-lucide="check" class="w-2 h-2"></i></div>
+                                    </div>
+                                    <span class="font-medium text-stone-700 text-sm">Career & Wisdom</span>
+                                </div>
+                            </label>
+
+                            <!-- Card 3 -->
+                            <label class="cursor-pointer relative group">
+                                <input type="radio" name="focus" class="peer sr-only radio-card">
+                                <div class="border border-stone-200 rounded-xl p-4 hover:border-brand-gold/50 transition-all bg-white h-full flex flex-col justify-between group-hover:shadow-md">
+                                    <div class="flex justify-between items-start mb-2">
+                                        <i data-lucide="heart" class="w-5 h-5 text-stone-400 group-hover:text-brand-gold"></i>
+                                        <div class="w-4 h-4 rounded-full border border-stone-300 flex items-center justify-center check-icon opacity-0 transition-opacity bg-brand-gold text-white"><i data-lucide="check" class="w-2 h-2"></i></div>
+                                    </div>
+                                    <span class="font-medium text-stone-700 text-sm">Love & Family</span>
+                                </div>
+                            </label>
+
+                            <!-- Card 4 -->
+                            <label class="cursor-pointer relative group">
+                                <input type="radio" name="focus" class="peer sr-only radio-card">
+                                <div class="border border-stone-200 rounded-xl p-4 hover:border-brand-gold/50 transition-all bg-white h-full flex flex-col justify-between group-hover:shadow-md">
+                                    <div class="flex justify-between items-start mb-2">
+                                        <i data-lucide="layers" class="w-5 h-5 text-stone-400 group-hover:text-brand-gold"></i>
+                                        <div class="w-4 h-4 rounded-full border border-stone-300 flex items-center justify-center check-icon opacity-0 transition-opacity bg-brand-gold text-white"><i data-lucide="check" class="w-2 h-2"></i></div>
+                                    </div>
+                                    <span class="font-medium text-stone-700 text-sm">Full Life Mix</span>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Add Ons with Checkboxes -->
+                    <div>
+                        <label class="block text-xs font-bold text-stone-500 uppercase tracking-wider mb-2">Add Ons</label>
+                        <div class="space-y-3">
+                            <label class="flex items-center justify-between p-4 border border-stone-200 rounded-xl bg-white hover:border-brand-gold/30 cursor-pointer transition-colors group shadow-sm hover:shadow-md">
+                                <div class="flex items-center">
+                                    <input type="checkbox" id="addon-copy" value="60" onchange="updateTotal()" class="w-5 h-5 rounded text-brand-gold focus:ring-brand-gold border-stone-300">
+                                    <div class="ml-3">
+                                        <span class="block text-sm font-medium text-brand-dark group-hover:text-brand-gold transition-colors">Extra Printed Book Copy</span>
+                                        <span class="block text-xs text-stone-500">Great for siblings or archives</span>
+                                    </div>
+                                </div>
+                                <span class="text-sm font-bold text-brand-dark">+$60.00</span>
+                            </label>
+                            
+                            <label class="flex items-center justify-between p-4 border border-stone-200 rounded-xl bg-white hover:border-brand-gold/30 cursor-pointer transition-colors group shadow-sm hover:shadow-md">
+                                <div class="flex items-center">
+                                    <input type="checkbox" id="addon-rush" value="100" onchange="updateTotal()" class="w-5 h-5 rounded text-brand-gold focus:ring-brand-gold border-stone-300">
+                                    <div class="ml-3">
+                                        <span class="block text-sm font-medium text-brand-dark group-hover:text-brand-gold transition-colors">Rush Delivery</span>
+                                        <span class="block text-xs text-stone-500">Expedited layout & shipping (1 week)</span>
+                                    </div>
+                                </div>
+                                <span class="text-sm font-bold text-brand-dark">+$100.00</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="space-y-1">
+                            <label class="text-xs font-bold text-stone-500 uppercase tracking-wider">First Name</label>
+                            <input type="text" id="fName" required class="w-full border border-stone-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-brand-gold/50 focus:border-brand-gold bg-stone-50/50">
+                        </div>
+                        <div class="space-y-1">
+                            <label class="text-xs font-bold text-stone-500 uppercase tracking-wider">Last Name</label>
+                            <input type="text" id="lName" required class="w-full border border-stone-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-brand-gold/50 focus:border-brand-gold bg-stone-50/50">
+                        </div>
+                    </div>
+                    <div class="space-y-1">
+                        <label class="text-xs font-bold text-stone-500 uppercase tracking-wider">Email Address</label>
+                        <input type="email" id="emailAddr" required class="w-full border border-stone-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-brand-gold/50 focus:border-brand-gold bg-stone-50/50">
+                    </div>
+
+                    <!-- Requested Month -->
+                    <div class="space-y-1">
+                        <label class="block text-xs font-bold text-stone-500 uppercase tracking-wider mb-2">Requested Session Time</label>
+                        <div class="grid grid-cols-2 gap-2">
+                            <button type="button" class="border border-brand-gold text-brand-gold rounded-lg py-2 text-sm bg-brand-gold/5 font-bold ring-1 ring-brand-gold shadow-sm">December (Now)</button>
+                            <button type="button" class="border border-stone-200 rounded-lg py-2 text-sm hover:border-brand-gold hover:text-brand-gold focus:ring-2 focus:ring-brand-gold bg-white text-stone-400">January</button>
+                        </div>
+                    </div>
+
+                    <!-- Total & Submit -->
+                    <div class="pt-6 border-t border-stone-200 mt-4">
+                        <div class="flex justify-between items-end mb-4">
+                            <span class="text-sm text-stone-500 font-medium">Estimated Total</span>
+                            <span id="totalDisplay" class="text-4xl font-serif text-brand-dark font-bold">$0.00</span>
+                        </div>
+                        <button type="submit" class="w-full bg-brand-dark text-white py-4 rounded-xl font-bold hover:bg-brand-gold transition-all duration-300 shadow-xl text-lg flex items-center justify-center gap-2 group">
+                            <i data-lucide="lock" class="w-5 h-5 group-hover:scale-110 transition-transform"></i>
+                            Secure Your Spot
+                        </button>
+                        <p class="text-center text-xs text-stone-400 mt-4 flex items-center justify-center gap-1">
+                            <i data-lucide="shield-check" class="w-3 h-3 text-brand-gold"></i>
+                            100% Satisfaction Guaranteed. Refundable before session.
+                        </p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Initialize Icons
+        lucide.createIcons();
+
+        // FAQ Toggle Logic
+        function toggleFaq(button) {
+            const content = button.nextElementSibling;
+            const icon = button.querySelector('i');
+            
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                icon.style.transform = 'rotate(180deg)';
+                button.classList.add('text-brand-gold');
+            } else {
+                content.classList.add('hidden');
+                icon.style.transform = 'rotate(0deg)';
+                button.classList.remove('text-brand-gold');
+            }
+        }
+
+        // Modal Logic
+        const modal = document.getElementById('bookingModal');
+        const packageSelect = document.getElementById('packageSelect');
+        const totalDisplay = document.getElementById('totalDisplay');
+        const imageStyleSection = document.getElementById('imageStyleSection');
+
+        function openModal(pkgName, price) {
+            modal.classList.remove('hidden');
+            
+            // If opened via specific button, set the dropdown
+            if (price) {
+                packageSelect.value = price;
+            } else if (pkgName) {
+                // Smart Default: If opened from Hero or generic CTA, default to the Most Popular (Premium)
+                if(pkgName === 'General' || pkgName === 'Hero' || pkgName === 'Bottom CTA') {
+                    packageSelect.value = '249.99'; 
+                }
+            }
+            
+            updateTotal();
+            document.body.style.overflow = 'hidden'; 
+            lucide.createIcons(); // Re-init icons if needed
+        }
+
+        function closeModal() {
+            modal.classList.add('hidden');
+            document.body.style.overflow = 'auto'; 
+        }
+
+        function updateTotal() {
+            let basePrice = parseFloat(packageSelect.value);
+            let total = basePrice;
+
+            // Logic to show/hide Image Style based on tier
+            // Digital ($124.99) doesn't get this option in this flow as they upload their own
+            if (basePrice === 124.99) {
+                imageStyleSection.classList.add('hidden');
+            } else {
+                imageStyleSection.classList.remove('hidden');
+            }
+
+            // Check Addons
+            const copyAddon = document.getElementById('addon-copy');
+            if (copyAddon && copyAddon.checked) total += parseFloat(copyAddon.value);
+
+            const rushAddon = document.getElementById('addon-rush');
+            if (rushAddon && rushAddon.checked) total += parseFloat(rushAddon.value);
+
+            totalDisplay.innerText = '$' + total.toFixed(2);
+        }
+
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            
+            const pkg = document.getElementById('packageSelect').options[document.getElementById('packageSelect').selectedIndex].text;
+            
+            // Get Radio Focus
+            let focus = "Not Selected";
+            const focusRadios = document.getElementsByName('focus');
+            for(let r of focusRadios) {
+                if(r.checked) {
+                    focus = r.nextElementSibling.querySelector('span').innerText;
+                }
+            }
+
+            // Get Image Style
+            let imgStyle = "N/A";
+            if(!imageStyleSection.classList.contains('hidden')){
+                 const imgRadios = document.getElementsByName('imageStyle');
+                 for(let r of imgRadios) {
+                    if(r.checked) {
+                        imgStyle = r.nextElementSibling.querySelector('span').innerText;
+                    }
+                }
+            }
+            
+            // Get Addons
+            let addons = [];
+            if(document.getElementById('addon-copy').checked) addons.push("Extra Printed Book Copy");
+            if(document.getElementById('addon-rush').checked) addons.push("Rush Delivery");
+            
+            const fName = document.getElementById('fName').value;
+            const lName = document.getElementById('lName').value;
+            const email = document.getElementById('emailAddr').value;
+            const total = document.getElementById('totalDisplay').innerText;
+            
+            // Using \r\n for universal newline compatibility in mailto body
+            const body = `New Booking Request\r\n\r\nPackage: ${pkg}\r\nFocus: ${focus}\r\nImage Style: ${imgStyle}\r\nAdd-ons: ${addons.join(', ') || 'None'}\r\nTotal: ${total}\r\n\r\nClient: ${fName} ${lName}\r\nEmail: ${email}\r\n\r\nPlease contact me to finalize the booking.`;
+            
+            window.location.href = `mailto:aafcbbuilders@gmail.com?subject=New Booking: ${fName} ${lName}&body=${encodeURIComponent(body)}`;
+            
+            closeModal();
+        }
+
+        // Mobile Menu
+        const mobileMenu = document.getElementById('mobile-menu');
+        function toggleMobileMenu() {
+            mobileMenu.classList.toggle('hidden');
+        }
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('shadow-md');
+                navbar.classList.replace('bg-white/95', 'bg-white');
+            } else {
+                navbar.classList.remove('shadow-md');
+                navbar.classList.replace('bg-white', 'bg-white/95');
+            }
+        });
+
+        // Intersection Observer for Scroll Animations
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    entry.target.classList.add('animate-fade-in-up');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-on-scroll').forEach((el) => {
+            // No initial state here to prevent FOUC, class added in CSS
+            observer.observe(el);
+        });
+
+        // Initialize Total on Load
+        updateTotal();
+
+    </script>
+</body>
+</html>
